@@ -1,4 +1,4 @@
-***Table of Content***
+***[[Home|home]]***
 # Getting started
 ## [[Installation|installation]]
 ## [[Usage|usage]]
