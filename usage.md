@@ -1,6 +1,6 @@
 # Usage
 
-Once you have [[installed the requirements|install]], next step is to create a skeleton for your project at http://ce-vm.codeenigma.net
+Once you have [[installed the requirements|installation]], next step is to create a skeleton for your project at http://ce-vm.codeenigma.net
 
 ## Directory structure and basic usage
 
