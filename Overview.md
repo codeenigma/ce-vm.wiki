@@ -31,10 +31,10 @@ in the 'service' list of your config.yml file.
 Those services are the most commonly used ones, and are enabled by default when generating a new project from [http://ce-vm.codeenigma.net](http://ce-vm.codeenigma.net). 
 You can however disable them in your config.yml file - provided you know what you're doing !
 
-- [[NGINX|nginx]: the Nginx webserver.
-- [[PHP-FPM|php]: the php interpreter for the webserver
-- [[PHP-CLI|php]: the main 'cli' container, to run php commands (composer, drush, console, ...) via ssh.
-- [[MySQL|mysql]: MySQL Community Edition
+- [[NGINX|nginx]]: the Nginx webserver.
+- [[PHP-FPM|php]]: the php interpreter for the webserver
+- [[PHP-CLI|php]]: the main 'cli' container, to run php commands (composer, drush, console, ...) via ssh.
+- [[MySQL|mysql]]: MySQL Community Edition
 
 ### Optional services
 
