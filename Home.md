@@ -15,7 +15,7 @@ It aims to be both:
 
 ## Quick start
 
-Make sure you [[installed the needed dependencies|installation]] (Docker+Vagrant) for your platform, then head over to http://ce-vm.codeenigma.net/ to get your first project setup.
+Make sure you have [[installed the needed dependencies|installation]] (Docker+Vagrant) for your platform, then head over to http://ce-vm.codeenigma.net/ to get your first project setup.
 
 ## Overview
 
