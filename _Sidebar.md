@@ -16,4 +16,7 @@
 ## [[Overrides|overrides]]
 ## [[Ansible playbooks|ansible]]
 # Topics
+## [[Upgrades|upgrades]]
 # Tips and examples
+## [[Helper scripts|scripts]]
+## [[SSH|ssh]]
