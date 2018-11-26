@@ -1,10 +1,19 @@
 # Table of Content
 ## Getting started
-### [Installation](/getting-started/installation.md)
-### Usage
+### [[Installation|installation]]
+### [[Usage|usage]]
 ## The stack
-### Overview
+### [[Overview|overview]]
 ### Services
+#### [[Dashboard|dashboard]]
+#### [[Syslog|log]]
+#### [[NGINX|nginx]]
+#### [[PHP|php]]
+#### [[Solr|solr]
+#### [[Solr|solr]
 ## Customize
+### [[Configuration|configuration]]
+### [[Overrides|overrides]]
+### [[Ansible playbooks|ansible]]
 ## Topics
 ## Tips and examples
