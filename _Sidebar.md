@@ -1,8 +1,10 @@
 # Table of Content
 ## Getting started
-### Installation
+### [Installation](/getting-started/installation.md)
 ### Usage
 ## The stack
 ### Overview
 ### Services
 ## Customize
+## Topics
+## Tips and examples
