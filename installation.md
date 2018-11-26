@@ -1,6 +1,6 @@
 # Installation
 
-The stack is well tested on Debian, Ubuntu and Mac OS X only, but should run on any major Linux distribution, Mac OS X and Windows.
+***The stack is well tested on Debian, Ubuntu and Mac OS X only, but should run on any major Linux distribution, Mac OS X and Windows.***
 
 ## Requirements
 
@@ -11,7 +11,7 @@ The stack is well tested on Debian, Ubuntu and Mac OS X only, but should run on 
 
 ## Vagrant
 
-Vagrant is used to orchestate and coordinate the containers, but also to make a few adjustments to the
+Vagrant is used to orchestrate and coordinate the containers, but also to make a few adjustments to the
 setup based on your host OS.
 The ce-vm implementation does not use VirtualBox, but Docker only.
 
@@ -50,4 +50,4 @@ In practice, this is very unpractical.
 
 ## ce-vm
 
-There is nothing more to do. The "stack' itself will install itself when you `vagrant up` for the first time, by git cloning the main ce-vm repo from https://github.com/codeenigma/ce-vm/ as ~/.CodeEnigma/ce-vm/5.x/ce-vm-upstream on your host.
+There is nothing more to do. The "stack' itself will install itself when you `vagrant up` for the first time, by git cloning the main ce-vm repo from https://github.com/codeenigma/ce-vm/ as ~/.CodeEnigma/ce-vm/${VERSION}/ce-vm-upstream on your host.
