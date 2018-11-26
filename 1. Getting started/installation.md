@@ -1,3 +1,4 @@
+# Installation
 
 The stack is well tested on Debian, Ubuntu and Mac OS X only, but should run on any major Linux distribution, Mac OS X and Windows.
 
