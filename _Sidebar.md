@@ -9,8 +9,7 @@
 ### [[Syslog|log]]
 ### [[NGINX|nginx]]
 ### [[PHP|php]]
-### [[Solr|solr]
-### [[Solr|solr]
+### [[Solr|solr]]
 # Customize
 ## [[Configuration|configuration]]
 ## [[Overrides|overrides]]
