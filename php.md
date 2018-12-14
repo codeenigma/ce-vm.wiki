@@ -44,7 +44,7 @@ This is the "primary" container in most cases (ie, a `vagrant ssh` is equivalent
 You can (and probably should) specify a GitHub token to use with Composer to avoid 
 hitting GitHub API rate limit.
 You can do so by setting the composer_github_oauth_token variable. Preferably set this in your custom 
-~/.CodeEnigma/ce-vm/5.x/ce-vm-custom/config.yml file instead of the project config.yml.
+~/.CodeEnigma/ce-vm/6.x/ce-vm-custom/config.yml file instead of the project config.yml.
 
 ### PHP_CodeSniffer
 

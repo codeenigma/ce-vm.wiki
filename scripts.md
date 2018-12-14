@@ -8,7 +8,7 @@ This script allows you to run vagrant commands from any directory within your pr
 To use it, add an alias of your choice (vg, vagrant, ce-vm, ...) to your .bashrc/.zshrc file.
 
 ```
-alias vg="/bin/sh $HOME/.CodeEnigma/ce-vm/5.x/ce-vm-upstream/scripts/vagrant-wrapper.sh"
+alias vg="/bin/sh $HOME/.CodeEnigma/ce-vm/6.x/ce-vm-upstream/scripts/vagrant-wrapper.sh"
 ```
 
 *Note: You will need to have used ce-vm at least once before you can add the alias, else the script won't be present yet.*
@@ -29,5 +29,5 @@ This however doesn't always work, as your bashrc won't always be sourced (eg in 
 
 A simple and robust alternative is to take advantage of default $PATH precedence: 
 1. Check your 'docker' binary is at /usr/bin/docker with `which docker`. If it's located elsewhere, just alter the provided script with the right path.
-2. Download the example script from https://raw.githubusercontent.com/codeenigma/ce-vm/5.x/scripts/docker-sudo.sh and rename it to /usr/local/bin/docker.
+2. Download the example script from https://raw.githubusercontent.com/codeenigma/ce-vm/6.x/scripts/docker-sudo.sh and rename it to /usr/local/bin/docker.
 3. Make sure it is executable `sudo chmod +x /usr/local/bin/docker`
