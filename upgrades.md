@@ -10,6 +10,8 @@ Any updates that break backward compatibilty (change in Vagrantfile, structure, 
 It is normally possible to keep using different major version in parallel (eg. 3.x for some projects, 4.x for others), so existing projects should still continue to work without porting them to a new version. 
 After a while though, version requirements for Vagrant/Docker will necessarily diverge.
 
+Due to mount point persistence, for each "major" upgrade, after following the steps below, you will need to ```vagrant destroy``` your project and ```vagrant up``` again.
+
 ### 6.x > 7.x
 Version 7.x is only "major" in that it fixes an issue with the auto update mechanism. It is fully backward compatible with version 6.x.
 #### Porting existing projects
