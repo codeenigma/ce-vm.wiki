@@ -8,7 +8,7 @@ This is a 2 step process.
 
 #### 1. Username
 
-This first think you need is to make sure your username matches what is expected 
+The first thing you need is to make sure your username matches what is expected 
 server-side, and not the default "vagrant" user.
 To ensure consistency, the best way is to create a custom ansible role in 
 your ~/.CodeEnigma/ce-vm/6.x/ce-vm-custom folder so that it applies to all of your projects.
